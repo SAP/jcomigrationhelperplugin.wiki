@@ -8,4 +8,4 @@ Just follow the simple steps below:
 It will show you the category **JCo Migration Tools** and the feature **JCo 3 Migration Helper Feature**.
 1. Follow the Eclipse installation steps to install the plugin.
 
-You are done. Follow the steps described in the (README)[https://github.com/SAP/jcomigrationhelperplugin] how to use the plugin.
+You are done. Follow the steps described in the [README](https://github.com/SAP/jcomigrationhelperplugin) how to use the plugin.
