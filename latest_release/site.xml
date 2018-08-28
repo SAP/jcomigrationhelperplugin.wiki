@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description name="JCoMigrationHelperPlugin" url="https://github.com/SAP/jcomigrationhelperplugin/wiki/latest_release/">
+      Update Site for the JCo Migration Helper Plugin.
+   </description>
+   <feature url="features/com.sap.ims.isa.jcomigrationhelper.feature_1.0.0.201605092203.jar" id="com.sap.ims.isa" version="1.0.0.201605092203">
+      <category name="com.sap.ims.isa"/>
+   </feature>
+   <category-def name="com.sap.ims.isa" label="JCo Migration Helper"/>
+</site>
